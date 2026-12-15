@@ -9,7 +9,7 @@ Entry for make.fun's "Fastest Nested JSON Flattener to Dotted CSV" bounty: flatt
 ## Run
 
 ```bash
-node main.mjs
+node main.ts
 ```
 
 Reads `/input/*.in`, writes `/output/*.out`.
